@@ -16,6 +16,11 @@ from setuptools import setup, find_packages
 import os
 import os.path
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 BASEDIR = os.path.abspath(os.path.dirname(__file__))
 
 
